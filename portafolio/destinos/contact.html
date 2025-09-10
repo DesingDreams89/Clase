@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About - Discover Nicaragua</title>
+  <link rel="stylesheet" href="Style/style_contac.css">
+  <link rel="stylesheet" href="enviar.php">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="logo"><img class="logoVar" src="img/logoturistico.png" alt="Logo"> DISCOVER</div>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="destinos.html">Destinations</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section class="hero about-hero">
+    <div class="hero-overlay">
+      <h1>contactanos </h1>
+      <p></p>
+    </div>
+  </section>
+
+  <!-- CONTACT INFO -->
+  <section class="contact-info">
+    <div class="contact-card">
+      <h3>📍 Dirección</h3>
+      <p>León, Nicaragua</p>
+    </div>
+    <div class="contact-card">
+      <h3>📞 Teléfono</h3>
+      <p>+505 8888-9999</p>
+    </div>
+    <div class="contact-card">
+      <h3>✉️ Email</h3>
+      <p>info@discovernica.com</p>
+    </div>
+  </section>
+
+ <!-- CONTACT FORM -->
+<section class="contact-form-section">
+  <h2>Escríbenos</h2>
+  <form class="contact-form" method="POST" action="enviar.php">
+    <div class="form-group">
+      <input type="text" name="nombre" placeholder="Tu Nombre" required>
+    </div>
+    <div class="form-group">
+      <input type="email" name="email" placeholder="Tu Email" required>
+    </div>
+    <div class="form-group">
+      <textarea name="mensaje" placeholder="Tu Mensaje" rows="5" required></textarea>
+    </div>
+    <button type="submit" class="btn-submit">Enviar</button>
+  </form>
+</section>
+
+
+<!-- FOOTER -->
+  <footer class="footer">
+  <div class="footer-content">
+    <p>© 2025 DesingDreams. Todos los derechos reservados.</p>
+    <div class="social-icons">
+      <a href="https://www.facebook.com/" target="_blank"><img src="img/logoFB.jpg" alt="Facebook"></a>
+      <a href="https://www.instagram.com/" target="_blank"><img src="img/logoINS.png" alt="Instagram"></a>
+     
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
